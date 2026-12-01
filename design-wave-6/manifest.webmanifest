@@ -1,7 +1,7 @@
 {
-  "name": "MPV PRISM Preview",
-  "short_name": "PRISM",
-  "description": "Design preview of MPV PRISM.",
+  "name": "MPV ELARA Preview",
+  "short_name": "ELARA",
+  "description": "Design preview of MPV ELARA.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
