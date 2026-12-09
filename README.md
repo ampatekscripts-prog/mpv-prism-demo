@@ -1,6 +1,6 @@
 # MPV ELARA preview
 
-Public preview of MPV ELARA (called MPV PRISM until 1 December 2026) by AMPATEK SCRIPTS, built for design review. This repository holds built demo files only; the source code is private.
+Public preview of MPV ELARA (called MPV PRISM until 1 December 2026) by Shiftory Studios (AMPATEK SCRIPTS until 9 December 2026), built for design review. This repository holds built demo files only; the source code is private.
 
 | Wave | Link |
 |---|---|
@@ -16,4 +16,4 @@ Tool: [device-check/](device-check/) reads a phone's screen size and safe areas,
 
 Open the link on a phone and add it to the home screen for full screen. Add `?perf=1` to the address for the performance overlay.
 
-Copyright AMPATEK SCRIPTS. All rights reserved. The Inter font is licensed under the SIL Open Font License 1.1 (`licenses/Inter-OFL.txt` in each wave folder). The emoji list (names and search words) comes from emojibase-data, MIT licence (`design-wave-2/licenses/emojibase-data-MIT.txt`); the emoji themselves are drawn by your device's own emoji font.
+Copyright Shiftory Studios. All rights reserved. The Inter font is licensed under the SIL Open Font License 1.1 (`licenses/Inter-OFL.txt` in each wave folder). The emoji list (names and search words) comes from emojibase-data, MIT licence (`design-wave-2/licenses/emojibase-data-MIT.txt`); the emoji themselves are drawn by your device's own emoji font.
