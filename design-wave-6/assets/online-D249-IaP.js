@@ -1,0 +1,1 @@
+import{n as e}from"./store-BLd5bxMa.js";import{i as t}from"./status-TS0GVcFC.js";function n(){return i(t(e=>e.status),e(e=>e.state))}function r(){return i(t.getState().status,e.getState().state)}function i(e,t){let n=e.wifi&&t.wifi,r=!t.airplane&&t.cellularData&&e.sim===`ready`&&e.network!==null&&e.bars>0;return n||r}export{n,r as t};

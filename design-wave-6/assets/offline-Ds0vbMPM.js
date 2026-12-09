@@ -1,0 +1,1 @@
+import{i as e,s as t}from"./index-CJnXE1Nq.js";import{v as n}from"./store-Cf2bZqBk.js";import{t as r}from"./online-D249-IaP.js";var i=t(e(),1);function a(e){let t=n();return(0,i.useMemo)(()=>({invoke:(n,i)=>n.startsWith(e)&&!r()?Promise.reject(Error(`No connection`)):t.invoke(n,i),on:(e,n)=>t.on(e,n)}),[t,e])}export{a as t};
